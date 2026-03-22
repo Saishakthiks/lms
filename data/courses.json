@@ -1,0 +1,112 @@
+[
+  {
+    "id": "1",
+    "title": "TypeScript Masterclass",
+    "instructor": "Sarah Johnson",
+    "thumbnail": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=400&h=250&fit=crop",
+    "rating": 4.8,
+    "students": 125000,
+    "price": 49.99,
+    "originalPrice": 79.99,
+    "discountPercent": 38
+  },
+  {
+    "id": "2",
+    "title": "DevOps with Docker & Kubernetes",
+    "instructor": "Michael Chen",
+    "thumbnail": "https://images.unsplash.com/photo-1618477388954-7852f32655ec?w=400&h=250&fit=crop",
+    "rating": 4.9,
+    "students": 89000,
+    "price": 59.99,
+    "originalPrice": 99.99,
+    "discountPercent": 40
+  },
+  {
+    "id": "3",
+    "title": "SQL & Database Design",
+    "instructor": "Emily Davis",
+    "thumbnail": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=400&h=250&fit=crop",
+    "rating": 4.7,
+    "students": 156000,
+    "price": 39.99,
+    "originalPrice": 69.99,
+    "discountPercent": 43
+  },
+  {
+    "id": "4",
+    "title": "Python for Data Science",
+    "instructor": "David Wilson",
+    "thumbnail": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=400&h=250&fit=crop",
+    "rating": 4.8,
+    "students": 203000,
+    "price": 44.99,
+    "originalPrice": 74.99,
+    "discountPercent": 40
+  },
+  {
+    "id": "5",
+    "title": "React.js Complete Guide",
+    "instructor": "Jessica Martinez",
+    "thumbnail": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400&h=250&fit=crop",
+    "rating": 4.9,
+    "students": 178000,
+    "price": 54.99,
+    "originalPrice": 89.99,
+    "discountPercent": 39
+  },
+  {
+    "id": "6",
+    "title": "Machine Learning for Beginners",
+    "instructor": "Robert Anderson",
+    "thumbnail": "https://images.unsplash.com/photo-1555255707-c07966088b7b?w=400&h=250&fit=crop",
+    "rating": 4.6,
+    "students": 95000,
+    "price": 64.99,
+    "originalPrice": 109.99,
+    "discountPercent": 41
+  },
+  {
+    "id": "7",
+    "title": "Data Structures and Algorithms",
+    "instructor": "Amanda Lee",
+    "thumbnail": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=250&fit=crop",
+    "rating": 4.8,
+    "students": 112000,
+    "price": 49.99,
+    "originalPrice": 84.99,
+    "discountPercent": 41
+  },
+  {
+    "id": "8",
+    "title": "Web Development for Beginners",
+    "instructor": "Chris Taylor",
+    "thumbnail": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=250&fit=crop",
+    "rating": 4.7,
+    "students": 245000,
+    "price": 34.99,
+    "originalPrice": 59.99,
+    "discountPercent": 42
+  },
+  {
+    "id": "9",
+    "title": "Introduction to Computer Science in Python",
+    "instructor": "Jennifer Brown",
+    "thumbnail": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=250&fit=crop",
+    "rating": 4.9,
+    "students": 189000,
+    "price": 29.99,
+    "originalPrice": 49.99,
+    "discountPercent": 40
+  },
+  {
+    "id": "10",
+    "title": "CS50: Introduction to Computer Science",
+    "instructor": "David Malan",
+    "thumbnail": "https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=400&h=250&fit=crop",
+    "rating": 4.9,
+    "students": 312000,
+    "price": 0,
+    "originalPrice": 199.99,
+    "discountPercent": 100
+  }
+]
